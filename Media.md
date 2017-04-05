@@ -1,6 +1,5 @@
 <html>
-<head>
-<title>Media</title>
+<head>Media
 </head>
 <h1>Digital Get Down Robot Dance</h1>
 <body>
