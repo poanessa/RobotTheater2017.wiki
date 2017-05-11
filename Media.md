@@ -1,5 +1,5 @@
 <html>     
-<head>Media
+<head>
 </head>
 Digital Get Down Robot Dance
 <p>
