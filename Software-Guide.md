@@ -1,1 +1,11 @@
-Soon!
+When we first started working on this project, we only had basic information about how the jimmy can be programmed to operate and express emotions. We learned about RME as a motion editor software that can be used to teach robots new poses. However working with RME was not always very easy. The RME software was written in C++ and it uses a Makefile to compile, build and generate the software output file that is used as the programs UI. Building this program did not always succeed for different reasons.
+
+The problem we had to deal with all the time is when we tried to run a change we made to a code, we did not see it. This was because these programs are designed to be rebuilt every time a change was made to the code so that the changes are applied. So, just remember to run the “make” command after any change to any of the parts of the framework and if any issues came up during compiling process, the next part of this chapter explains some troubleshooting steps to take.
+
+One of these reasons is the “darwin.a” file which is a library object required to build all of the HROS1 programs with no errors. In order to fix this problem, we did some research and found out that going to the folder “HROS1-Framework/Linux/ build” and running the “make” command should generate a folder called “lib” in the same directory and this new folder should hold this “darwin.a” file if the “make” command was successfully processed and compiled all the necessary files with no errors. 
+
+Another issue was that trying to build the RME or some other programs from the HROS1 project will fail and gives different reason each time. Every time we tried to research these reasons, we got no clear solutions. After trying several different ways to fix this issue, we came up with the conclusion that using “sudo” (getting root/ administration access) before any “make” command will always work and will build the project with no errors. 
+
+At the beginning of the term, it happened to us that when we wanted to use a motion that we’ve created on one of the robots on another robot, we copy the whole HROS1- Framework to the second jimmy and sometimes the files will not copy completely and the program will give  errors when compiling so we think we lost the work we did. The way to work that out was to copy only the “HROS1-Framework/Data” folder that includes binary files which represent the motions created using the RME program.
+
+The previous fixes apply to all the programs provided in the HROS1-Framework (dxl_monitor, walk_tuner, PS3_demo, walk in addition to RME)
