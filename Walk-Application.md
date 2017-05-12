@@ -1,5 +1,8 @@
-“Walk” can be found in the same directory as the RME and Walk_tuner applications
 
+“Walk” can be found in the same directory as the RME and Walk_tuner applications</center>
+![](https://raw.githubusercontent.com/poanessa/RobotTheater2017/master/Media/Walk%20Application.png)
+
+<p>
 Takes 2 inputs:
 Input 1: 
 1 - Walk (makes the robot walk)
