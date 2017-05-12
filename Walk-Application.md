@@ -1,5 +1,3 @@
-<h1>“Walk” Application Notes</h1>
-
 “Walk” can be found in the same directory as the RME and Walk_tuner applications
 
 Takes 2 inputs:
