@@ -1,4 +1,4 @@
-“Walk” Application Notes
+<h1>“Walk” Application Notes</h1>
 
 “Walk” can be found in the same directory as the RME and Walk_tuner applications
 
@@ -16,12 +16,15 @@ Input 2:
 
 Examples:
 >1 10  
-robot walks for 10 seconds forward
+
+Robot walks for 10 seconds forward
 
 >2 -45
+
 Robot turns right 45 degrees
 
 >3 63
+
 Plays motion 63
 
 This application allows for switching between motions and walking.  A script should be created to allow us to trigger walking/motions at the same time as audio is played. This may be an external code.
