@@ -4,8 +4,8 @@
 <h1>Videos</h1>
 Digital Get Down Robot Dance
 <p>
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Bysy-wfwfaE
-" target="_blank"><img src="http://img.youtube.com/vi/Bysy-wfwfaE/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=16T6aFG6pdI
+" target="_blank"><img src="http://img.youtube.com/vi/16T6aFG6pdI/0.jpg" 
 alt="Digital Get Down" width="240" height="180" border="10" /></a>
 <p>
 Robot/ Human Interactions
