@@ -21,10 +21,7 @@ Robot/ Human Interactions
 " target="_blank"><img src="http://img.youtube.com/vi/IIaL3MHm_dM/0.jpg" 
 alt="Robots/Human Interactions" width="240" height="180" border="10" /></a>
 
-<hr>
-<h1>Images</h2>
-<p>
-Coming soon!
+
 <body>
 </body>
 </html>
